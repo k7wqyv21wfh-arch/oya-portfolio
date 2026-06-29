@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>soyoka oya Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!--グーグルフォント-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Zen+Old+Mincho&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="main">
+        <!-- ハンバーガーボタン -->
+        <button class="menu-btn" id="menuBtn" aria-label="メニューを開く">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- メニュー -->
+        <nav class="menu" id="menu">
+            <ul>
+                <li><a href="index.html">Top</a></li>
+                <li><a href="works.html">Works</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <div class="name-group">
+            <h3>SOYOKA OYA</h3>
+        </div>
+        <div class="list-group">
+            <ul>
+                <li><a href="index.html">TOP</a></li>
+                <li><a href="works.html">WORKS</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+            </ul>
+        </div>
+
+        <div class="top-container section is-active" id="top">
+            <div class="top-left-wrapper">
+                <div class="top-left-group">
+                    <div class="title-group">
+                        <h1>Digital Design<br>Portfolio.</h1>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#works">
+                <div class="scroll-line-wrapper">
+                    <div class="scroll-line-inner">
+                        <p>scroll</p>
+                        <div class="scroll-line"></div>
+                    </div>
+                </div>
+            </a>
+
+            <div class="top-right-wrapper">
+                <div class="slideshow-container">
+                    <div class="slide">
+                        <img src="img/works-img/works-graphic-01.png" alt="グラフィック作品1">
+                    </div>
+                    <div class="slide">
+                        <img src="img/works-img/works-graphic-02.png" alt="グラフィック作品2">
+                    </div>
+                    <div class="slide">
+                        <img src="img/works-img/works-graphic-05.png" alt="グラフィック作品3">
+                    </div>
+                    <div class="slide">
+                        <img src="img/works-img/works-graphic-06.png" alt="グラフィック作品4">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="works-container section" id="works">
+            <div class="works-left-wrapper">
+                <h1>Works</h1>
+                <p>制作した作品を載せています。<br>グラフィック作品、映像作品、制作したウェブサイトで分類しています。</p>
+                <a href="works.html" class="works-btn">More View<div class="dot"></div></a>
+            </div>
+
+            <div class="scroll-line-container">
+                <div class="scroll-container-inner">
+                    <a class="scroll-line-up-container" href="#top">
+                        <div class="scroll-line-up-wrapper">
+                            <div class="scroll-line-up"></div>
+                        </div>
+                    </a>
+
+                    <a class="scroll-line-down-container" href="#about">
+                        <div class="scroll-line-down-wrapper">
+                            <div class="scroll-line-down"></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="works-right-wrapper">
+                <div class="works-img">
+                    <a href="works/works-graphic-01/works-graphic-01.html">
+                        <img src="img/works-img/works-graphic-01.png" alt="グラフィック作品1">
+                    </a>
+                </div>
+                <div class="works-img">
+                    <a href="works/works-graphic-02/works-graphic-02.html">
+                        <img src="img/works-img/works-graphic-02.png" alt="グラフィック作品2">
+                    </a>
+                </div>
+                <div class="works-img">
+                    <a href="works/works-graphic-06/works-graphic-06.html">
+                        <img src="img/works-img/works-graphic-06.png" alt="グラフィック作品3">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-container section" id="about">
+            <div class="about-left-wrapper">
+                <h1>About me</h1>
+                <p>私のプロフィールと、デザインへの向き合い方について、最後に趣味を紹介しています。</p><a href="about.html" class="about-btn">More View<div
+                        class="dot"></div>
+                </a>
+            </div>
+            <div class="scroll-line-container">
+                <div class="scroll-container-inner-about">
+                    <a class="scroll-line-up-container" href="#works">
+                        <div class="scroll-line-up-wrapper">
+                            <div class="scroll-line-up"></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="about-right-wrapper">
+                <div class="about-right-group">
+                    <div class="about-img">
+                        <a href="about.html#photo">
+                            <img src="img/about-img/photo-04.JPG" alt="空の写真">
+                        </a>
+                    </div>
+                    <div class="about-img">
+                        <a href="about.html#photo">
+                            <img src="img/about-img/photo-02.png" alt="クリスマスの写真">
+                        </a>
+                    </div>
+
+                    <div class="about-img">
+                        <a href="about.html#photo">
+                            <img src="img/about-img/photo-01.JPEG" alt="バラの写真">
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
